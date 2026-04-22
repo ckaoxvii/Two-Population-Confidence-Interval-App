@@ -38,7 +38,7 @@ mathjax_render <- function(tbl) {
 }
 
 ui <- page_sidebar(
-  title = "Confidence Interval Calculator for Two Population Proportions",
+  title = "Two-Proportion Confidence Interval Calculator",
   theme = bs_theme(
     primary = "#A90533",
     "navbar-bg" = "#A90533",
